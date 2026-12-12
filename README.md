@@ -104,7 +104,7 @@ Seluruh daftar library Python yang dibutuhkan (`textual` dan `psycopg2-binary`) 
 
 ### Windows (PowerShell / CMD)
 ```powershell
-git clone <url-repositori-github-anda>
+git clone https://github.com/bian-lfrz/smartbudget.git
 cd smartbudget
 python -m venv .venv
 .venv\Scripts\activate
@@ -114,7 +114,7 @@ pip install -r requirements.txt
 ### Linux (Ubuntu / Debian)
 ```bash
 sudo apt update && sudo apt install git python3-venv python3-pip -y
-git clone <url-repositori-github-anda>
+git clone https://github.com/bian-lfrz/smartbudget.git
 cd smartbudget
 python3 -m venv .venv
 source .venv/bin/activate
